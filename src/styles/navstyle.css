@@ -1,0 +1,45 @@
+.nav{
+    background-color:'#009EE2'; 
+    padding-left:100px;
+    padding-right:100px;
+    display:'flex'; 
+    justify-content:'space-between'; 
+    margin-left:0px; 
+    margin-right:0px; 
+    height:100px; 
+    align-content:'center'; 
+    align-items:'center';
+}
+
+.bouton1{    
+    cursor:'pointer';
+    width:190px;
+     height:63px; 
+     font-size:20px; 
+     color:'white'; 
+     background-color:'#009EE2';
+      border-width:1; 
+      border-color:'white';
+      border-radius:40px; 
+       margin-right:20px;
+
+}
+
+.bouton2{    
+    cursor:'pointer';
+    width:190px;
+     height:63px; 
+     font-size:20px; 
+     color:'#009EE2'; 
+     background-color:'white';
+      border-width:1; 
+      border-color:'white';
+      border-radius:40px; 
+       margin-right:20px;
+
+}
+
+.bouton1:hover{
+    background-color:'#007BB8'; 
+    
+}
